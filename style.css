@@ -212,4 +212,6 @@ body.static *{animation:none!important;transition:none!important}
   .items{grid-template-columns:1fr 1fr}
   .item .prev{height:76px}
   .kv b{font-size:14.5px}
+  .own{display:none}
+  .item .row2{justify-content:flex-start}
 }
